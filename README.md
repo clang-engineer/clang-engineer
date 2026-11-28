@@ -1,6 +1,10 @@
 # clang.engineer
 
-Backend engineer building developer tools, database adapters, and systems-oriented software.
+Software engineer focused on backend development, data systems, and developer tooling.
+
+I studied statistics and started programming with C. Today I build systems for integrating, searching, analyzing, and visualizing healthcare data, primarily with Java/Kotlin and TypeScript.
+
+I enjoy understanding how software works beneath the interface — from operating systems and runtimes to databases and development tools. I turn recurring problems into reusable open-source tools and document what I learn, focusing on the relationships between concepts rather than isolated commands.
 
 [Technical blog](https://clang-engineer.github.io/) · [Devkit](https://clang-engineer.github.io/devkit/) · [Radar](https://clang-engineer.github.io/radar/)
 
@@ -31,4 +35,8 @@ Backend engineer building developer tools, database adapters, and systems-orient
 
 ## Stack
 
-Java · Kotlin · Spring · TypeScript · React · Python · C/C++ · SQL · Linux · Docker
+**Backend:** Java · Kotlin · Spring Boot · Spring Batch · Python  
+**Frontend:** TypeScript · JavaScript · React  
+**Data:** PostgreSQL · Oracle · MySQL · MSSQL · Tibero · Vertica · Elasticsearch  
+**Systems & infrastructure:** C/C++ · Linux · Docker · Nginx  
+**Developer tools:** Neovim · tmux · Fish · Git
