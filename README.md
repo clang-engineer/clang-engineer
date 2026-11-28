@@ -25,8 +25,9 @@ Backend engineer building developer tools, database adapters, and systems-orient
 
 ## Community contributions
 
-- awesome-neovim: [jvm-env.nvim #2365](https://github.com/rockerBOO/awesome-neovim/pull/2365), [dadbod-vertica.nvim #2355](https://github.com/rockerBOO/awesome-neovim/pull/2355)
-- Harlequin documentation: [H2 #162](https://github.com/tconbeer/harlequin-web/pull/162), [Vertica #163](https://github.com/tconbeer/harlequin-web/pull/163)
+- Listed in awesome-neovim: [jvm-env.nvim #2365](https://github.com/rockerBOO/awesome-neovim/pull/2365), [dadbod-vertica.nvim #2355](https://github.com/rockerBOO/awesome-neovim/pull/2355)
+- Accepted into Harlequin community-adapter documentation: [H2 #162](https://github.com/tconbeer/harlequin-web/pull/162)
+- Vertica community-adapter documentation contribution: [#163](https://github.com/tconbeer/harlequin-web/pull/163)
 
 ## Stack
 
