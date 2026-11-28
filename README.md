@@ -22,10 +22,6 @@ I care about fundamentals and how things work under the hood — runtimes, opera
 
 ### Featured Open Source
 
-#### [themeset](https://github.com/clang-engineer/themeset)
-
-Coordinate existing themes across terminal tools with one CLI. Includes interactive previews, dry-run plans, and Homebrew installation.
-
 #### [ecosystem-rankings](https://github.com/clang-engineer/ecosystem-rankings)
 
 A configurable GitHub rankings collector and embeddable viewer for developer-tool ecosystems. Explore the [Radar example](https://clang-engineer.github.io/radar/).
